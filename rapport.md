@@ -1,0 +1,3 @@
+vite : assez bonne compréhension de l'exercise , point de blocage et utilisation  de l'ia pour la gestion des taches; Date.now?, .map et .filer avec besoin de generer aussi car je savais pas comment l'utilser dans le code et ia pour corriger les erreurs a la fin de cette partie, je me suis aidé du cours aussi
+
+next : plus importante utilisation de l'ia , moins eu l'opportunité de le travailler en cours néammoins compris les grandes lignes du languages , a approfondir..
