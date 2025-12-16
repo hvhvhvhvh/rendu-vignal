@@ -1,0 +1,11 @@
+function Apropos() {
+  return (
+    <div>
+      <h1>Accueil</h1>
+      <p>Cette application a été créée dans le cadre du cours React.</p>
+    </div>
+  );
+}
+
+export default Apropos;
+
